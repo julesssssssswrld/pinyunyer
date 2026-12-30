@@ -42,7 +42,7 @@ Letters are small enough that the scene reads as a picture, at least 100 across 
 
 ## Flower
 
-A single stem with two broad pointed leaves and 6 to 8 white bells hanging from one side of the arch, smallest buds at the tip.
+A single stem with two broad pointed leaves and 6 to 8 pink bells hanging from one side of the arch, smallest buds at the tip.
 
 Bloom order on load, about 8 seconds: shoot rises, leaves unfurl, stem arches, buds appear, bells open one by one from the base to the tip. Afterwards it sways gently.
 

@@ -164,23 +164,23 @@ export class Flower {
 
   drawBud(ctx, size) {
     const shade = ctx.createRadialGradient(-size * 0.12, size * 0.3, 0, 0, size * 0.4, size * 0.55);
-    shade.addColorStop(0, '#f4ffe8');
-    shade.addColorStop(1, '#6faf5a');
+    shade.addColorStop(0, '#ffe9f4');
+    shade.addColorStop(1, '#e2639f');
     ctx.fillStyle = shade;
     ctx.beginPath();
     ctx.ellipse(0, size * 0.4, size * 0.34, size * 0.45, 0, 0, Math.PI * 2);
     ctx.fill();
   }
 
-  // a round white cup with curled scallops; "flare" is how far the rim has opened
+  // a round pink cup with curled scallops; "flare" is how far the rim has opened
   drawBell(ctx, s, flare) {
     const rim = 0.82;
     const curl = 0.1 + 0.16 * flare;
     const shade = ctx.createRadialGradient(-s * 0.16, s * 0.36, 0, -s * 0.04, s * 0.45, s * 0.66);
-    shade.addColorStop(0, '#ffffff');
-    shade.addColorStop(0.35, '#eef9f3');
-    shade.addColorStop(0.72, '#a9d0c0');
-    shade.addColorStop(1, '#4f7d70');
+    shade.addColorStop(0, '#fff2f9');
+    shade.addColorStop(0.35, '#ffc4e1');
+    shade.addColorStop(0.72, '#ff74b8');
+    shade.addColorStop(1, '#a82a6e');
     ctx.fillStyle = shade;
     ctx.beginPath();
     ctx.moveTo(0, 0);
@@ -199,7 +199,7 @@ export class Flower {
     ctx.strokeStyle = '#000';
     ctx.stroke();
     ctx.fill();
-    ctx.strokeStyle = '#7fb3a0';
+    ctx.strokeStyle = '#e0559a';
     ctx.lineWidth = s * 0.05;
     for (const side of [-1, 1]) {
       ctx.beginPath();
@@ -208,7 +208,7 @@ export class Flower {
       ctx.stroke();
     }
     // the shaded mouth and the yellow stamens inside it
-    ctx.fillStyle = '#3f6b55';
+    ctx.fillStyle = '#7c2250';
     ctx.beginPath();
     ctx.ellipse(0, s * (rim + 0.04), s * 0.3 * flare, s * 0.085, 0, 0, Math.PI * 2);
     ctx.fill();
