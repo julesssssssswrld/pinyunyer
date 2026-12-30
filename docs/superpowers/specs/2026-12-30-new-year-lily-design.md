@@ -83,7 +83,7 @@ At zero, or on any later visit:
 - The countdown disappears. A later visit blooms faster first, about 4 seconds.
 - Fireworks rise from the bells, burst above in several colours, and repeat for as long as the page is open.
 - The message appears in large capitals made of letters, stacked: `HAPPY` / `NEW` / `YEAR` / `TWIN!`
-- The signature appears below it, above the code strip.
+- The signature stays where it is, above the code strip.
 - No full-screen flashes.
 
 ## Code strip
@@ -93,7 +93,7 @@ Five lines of the app's real source, each the step that just ran (frame drawing,
 ## Text on screen
 
 - `Happy New Year Twin!`
-- `- julesssssssswrld`
+- `- julesssssssswrld`, during the countdown and after it, just above the code strip.
 - The countdown digits, the code strip and the `♪` button.
 
 The browser tab title is `2027`.

@@ -82,7 +82,7 @@ function describe(remaining) {
   const minutes = Math.ceil(remaining / 60000);
   const text = newYear
     ? `Happy New Year Twin! ${SIGNATURE}`
-    : `${Math.floor(minutes / 60)} hours ${minutes % 60} minutes until 1 January 2027`;
+    : `${Math.floor(minutes / 60)} hours ${minutes % 60} minutes until 1 January 2027 ${SIGNATURE}`;
   if (text !== described) description.textContent = described = text;
 }
 
@@ -124,7 +124,7 @@ function frame(now) {
   fireworks.draw(art, unit);
   screen.render();
 
-  if (newYear) screen.label(SIGNATURE, width / 2, height - 80, 15, '#f2f2f2', 'center');
+  screen.label(SIGNATURE, width / 2, height - 80, 15, '#f2f2f2', 'center');
   trace.tick(now);
   const fits = Math.floor((width - 16) / 6);
   trace.lines().forEach((line, i, lines) => {
